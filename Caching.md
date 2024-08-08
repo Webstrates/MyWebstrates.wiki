@@ -5,18 +5,18 @@ webstrate.cache.enable()
 ```
 
 To disable caching for a webstrate:
-```
+```javascript
 webstrate.cache.disable()
 ```
 
 
 To see a list of cached files:
-```
+```javascript
 webstrate.cache.cached
 ```
 
 To remove a file from the cache:
-```
+```javascript
 webstrate.cache.remove(url)
 ```
 
