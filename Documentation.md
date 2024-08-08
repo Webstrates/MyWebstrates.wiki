@@ -1,5 +1,6 @@
 These wiki-pages document the functionality and features of MyWebstrates. 
-**NB:** These pages are work-in-progress 
+
+**NB:** These pages are work-in-progress.
 
 # Basic use
 
