@@ -1,6 +1,6 @@
 To enable offline use, MyWebstrates can per webstrate cache all requests to external resources such as images or libraries.
 To enable caching for a specific webstrate call:
-```
+```javascript
 webstrate.cache.enable()
 ```
 
