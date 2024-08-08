@@ -1,3 +1,6 @@
+These wiki-pages document the functionality and features of MyWebstrates. 
+**NB:** These pages are work-in-progress 
+
 # Basic use
 
 Navigate to a location hosting the MyWebstrates client, e.g., `https://my.webstrates.net`. This will install the MyWebstrates client in your browser.
