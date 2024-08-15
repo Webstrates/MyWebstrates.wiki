@@ -8,7 +8,7 @@ To see the version hash of the current version of a webstrate:
 webstrate.versionHash
 ```
 
-To see the local version number of the webstrate. This might differ for other clients (NB: this property is async):
+To see the local version number of the webstrate. Note that this property is async, and that the number might differ from other clients:
 ```javascript
 webstrate.version
 ```
