@@ -8,7 +8,7 @@ To see the version hash of the current version of a webstrate:
 webstrate.versionHash
 ```
 
-To see the local version number of the webstrate. Note that this property is async, and that the number might differ from other clients:
+To see the local version number of the webstrate. Note that the number might differ from other clients:
 ```javascript
 webstrate.version
 ```
@@ -24,7 +24,7 @@ Give the current version of a webstrate a human-readable name:
 webstrate.tag(tagName)
 ```
 
-To see the list of tags (NB: this property is async):
+To see the list of tags:
 ```javascript
 webstrate.tags
 ```
